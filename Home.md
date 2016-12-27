@@ -19,7 +19,7 @@ ZIT Professionals, SIT Professionals, SIT clients  , SIT companies  ,etc...
 
 Who  are  the   Members   of  WRIT?
 
-JAVA/J2ee, Dotnet,  PHP,Webdesign-(JQUERY,JSON,HTML,bootstrap.js,node.js,javascript,etc),SAP  ,C/C++, PHYTHON,  Oracle ,LINUX,Unix, MAC, IBM  and   Google.
+JAVA/J2ee,  PHP,Webdesign-(JQUERY,JSON,HTML,bootstrap.js,node.js,javascript,etc),SAP  ,C/C++, PHYTHON,  Oracle ,LINUX,Unix, MAC, IBM  and   Google.
 
 WRIT  is  the  leader  of all  technologies...
 
